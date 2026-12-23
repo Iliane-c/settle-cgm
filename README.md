@@ -47,5 +47,6 @@ results/                 one table and one figure per module
 | 11. Robustness | Does the result of module 8 hold under other definitions? | Exploratory, [module 11](docs/en/module11-robustness.md) |
 | 12. Thirty years later | Does high insulin behind normal tests go with later diabetes? | Run on NHANES III phase 1, undetermined, [module 12](docs/en/module12-thirty-years.md) |
 | 13. Added value | What does insulin add to age, sex, weight and normal test values? | Exploratory, adds little, [module 13](docs/en/module13-added-value.md) |
+| 14. Sensor and sugar | Behind normal tests, does a sensor follow the response to sugar? | Exploratory, Hall, [module 14](docs/en/module14-after-meals.md) |
 
 All modules are exploratory. The confirmation plan is a [draft under revision](docs/en/frozen-plan.md): NHANES 2021 to 2023 (`scripts/confirm_nhanes.py`) and the Metwally et al. 2025 cohort. `scripts/confirm_metwally.py` runs only after the plan is public.

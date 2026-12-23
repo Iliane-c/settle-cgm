@@ -73,3 +73,8 @@ The share of adults with normal tests and high insulin goes from 9% to 27% depen
 ![Module 13](results/module13_added_value.png)
 
 For finding people whose glucose stays high after sugar although both blood tests are normal, fasting insulin adds 0.001 (-0.009 to 0.011) to an AUROC of 0.67 reached with age, sex, body mass index and the two test values. Details: [docs/en/module13-added-value.md](docs/en/module13-added-value.md).
+
+## Module 14: does a sensor follow the response to sugar? (exploratory)
+![Module 14](results/module14_after_meals.png)
+
+In 38 people with normal blood tests, sensor glucose follows the glucose 2 hours after a sugar drink (Spearman 0.53, 0.24 to 0.76). Fasting glucose: 0.29 (-0.08 to 0.58). That the sensor does better is not shown (difference 0.25, -0.18 to 0.67). Details: [docs/en/module14-after-meals.md](docs/en/module14-after-meals.md).
