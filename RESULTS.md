@@ -78,3 +78,13 @@ For finding people whose glucose stays high after sugar although both blood test
 ![Module 14](results/module14_after_meals.png)
 
 In 38 people with normal blood tests, sensor glucose follows the glucose 2 hours after a sugar drink (Spearman 0.53, 0.24 to 0.76). Fasting glucose: 0.29 (-0.08 to 0.58). That the sensor does better is not shown (difference 0.25, -0.18 to 0.67). Details: [docs/en/module14-after-meals.md](docs/en/module14-after-meals.md).
+
+## Module 15: attacks on modules 13 and 14 (exploratory)
+![Module 15](results/module15_attacks.png)
+
+Fasting insulin adds little in every variant (point estimates below 0.02), while age, the positive control, is clearly seen (0.063). With a curved effect the gain is 0.018 (-0.004 to 0.040), so "little", not "nothing". The sensor result holds in every variant, and falls to 0.37 (0.04 to 0.68) after adjustment. Details: [docs/en/module15-attacks.md](docs/en/module15-attacks.md).
+
+## Module 16: is the risk lowest in the middle? (exploratory)
+![Module 16](results/module16_u_shape.png)
+
+A U shape seen in NHANES 2005 to 2016 is not seen again in NHANES III phase 1 (0.06, -0.11 to 0.24), which is too small to exclude it. Details: [docs/en/module16-u-shape.md](docs/en/module16-u-shape.md).

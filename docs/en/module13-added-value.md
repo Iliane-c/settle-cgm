@@ -17,6 +17,8 @@ A gain below 0.02 is considered too small to matter. This limit is a choice.
 - Otherwise undetermined. If both are true, the gain is real but too small to matter.
 
 # Results (23 December 2026)
+**Softened by [module 15](module15-attacks.md):** insulin adds little, not nothing. With a curved effect the gain is 0.018 (-0.004 to 0.040).
+
 | Data | People | Hidden cases | AUROC, known facts | Gain from insulin | Gain if weight is unknown |
 |---|---|---|---|---|---|
 | NHANES 2005 to 2016 | 4,517 | 397 | 0.67 (0.62 to 0.71) | 0.001 (-0.009 to 0.011) | 0.015 (-0.008 to 0.039) |
