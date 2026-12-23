@@ -98,3 +98,8 @@ About 240 people with normal blood tests, a sensor and a sugar test are needed i
 ![Module 18](results/module18_measure_and_days.png)
 
 The mean is the most stable sensor measure from day to day (0.74). False alarms of the planned test stay near 2%. On the same yardstick, insulin has a small link with the 2-hour glucose (0.12, 0.09 to 0.15, 4,519 people). The sensor looks better (0.34) but its interval includes 0 (-0.01 to 0.62, 38 people): undetermined. Details: [docs/en/module18-measure-and-days.md](docs/en/module18-measure-and-days.md).
+
+## Module 19: is HbA1c itself a good test? (exploratory, checks known facts)
+![Module 19](results/module19_hba1c.png)
+
+HbA1c of 6.5 or more finds 29% (25 to 34) of people with a 2-hour glucose of 200 or more, fasting glucose of 126 or more finds 43%. At equal alerts, fasting glucose finds 6 points more (1 to 11). For later deaths, HbA1c is undetermined (1.26, 0.91 to 1.73, alone). Details: [docs/en/module19-hba1c.md](docs/en/module19-hba1c.md).

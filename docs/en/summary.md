@@ -38,7 +38,7 @@ One question, one main test, decided in advance:
 The plan will be registered publicly before any data arrive. The code is written, tested and can run at the data owner's site, so that no personal data need to leave it.
 
 ## Why it matters
-Glucose sensors are now sold to people without diabetes. It is not clear what they add to a normal blood test. A yes would open a simple way to look for early trouble. A no would spare many people a useless device.
+Glucose sensors are now sold to people without diabetes. It is not clear what they add to a normal blood test. A yes would open a simple way to look for early trouble. A no would spare many people an unnecessary device.
 
 ## Limits
 Small sensor sample from one city. One moment in time: we do not show that these people later develop diabetes. The survey weights are not used in the figures of the table.
