@@ -65,3 +65,4 @@ A link does not show that a sensor should be used for screening, nor that it pre
 - Exact number of eligible people in the cohort.
 - Whether the sensor was worn during the sugar test.
 - Sensor model and interval between readings.
+- Whether some people took the sugar test twice. If so, the mean of both is the outcome ([module 23](module23-second-test.md)).

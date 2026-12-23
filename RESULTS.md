@@ -118,3 +118,8 @@ Testing the 30% of people with the highest score (age, sex, body mass index, bot
 ![Module 22](results/module22_eyes.png)
 
 No sign of it: 5 of 101 hidden cases have damage against 42 of 540 others, odds ratio 0.71 (0.18 to 2.86), too few people to say more. Among the three tests, HbA1c is the only one that keeps a link with eye damage when they are taken together (1.35, 1.01 to 1.81). Details: [docs/en/module22-eyes.md](docs/en/module22-eyes.md).
+
+## Module 23: would hidden cases still be cases on another day? (exploratory)
+![Module 23](results/module23_second_test.png)
+
+With the published day-to-day variation of the sugar test (16.7%), a second test would confirm 44% (39 to 50) of hidden cases. A lasting problem concerns about 5% (3 to 8) of adults with normal tests, not 7%. The noise of the test does not explain why known facts find them badly (best possible AUROC 0.94, reached 0.67). Details: [docs/en/module23-second-test.md](docs/en/module23-second-test.md).

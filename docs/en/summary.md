@@ -41,7 +41,7 @@ The plan will be registered publicly before any data arrive. The code is written
 Glucose sensors are now sold to people without diabetes. It is not clear what they add to a normal blood test. A yes would open a simple way to look for early trouble. A no would spare many people an unnecessary device.
 
 ## Limits
-Small sensor sample from one city. One moment in time: we do not show that these people later develop diabetes. The survey weights are not used in the figures of the table.
+Small sensor sample from one city. One moment in time: we do not show that these people later develop diabetes. The survey weights are not used in the figures of the table. The sugar test changes from day to day: we estimate that a second test would confirm about half of the hidden cases, or a little less.
 
 ## What we are looking for
 A researcher willing to guide the project, and access to a suitable cohort.
