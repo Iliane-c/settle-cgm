@@ -45,6 +45,7 @@ results/                 one table and one figure per module
 | 9. Islets | Do beta cells fall before or after diagnosis? | Run on organ donors, exploratory, [module 9](docs/en/module9-islets.md) |
 | 10. Warning sign | Behind normal tests, does high insulin go with a failing response to sugar? | Run on NHANES, [plan and results](docs/en/module10-sugar-drink.md) |
 | 11. Robustness | Does the result of module 8 hold under other definitions? | Exploratory, [module 11](docs/en/module11-robustness.md) |
-| 12. Thirty years later | Does high insulin behind normal tests go with later diabetes? | [Plan](docs/en/module12-thirty-years.md) written, data not opened |
+| 12. Thirty years later | Does high insulin behind normal tests go with later diabetes? | Run on NHANES III phase 1, undetermined, [module 12](docs/en/module12-thirty-years.md) |
+| 13. Added value | What does insulin add to age, sex, weight and normal test values? | Exploratory, adds little, [module 13](docs/en/module13-added-value.md) |
 
 All modules are exploratory. The confirmation plan is a [draft under revision](docs/en/frozen-plan.md): NHANES 2021 to 2023 (`scripts/confirm_nhanes.py`) and the Metwally et al. 2025 cohort. `scripts/confirm_metwally.py` runs only after the plan is public.

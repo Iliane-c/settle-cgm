@@ -24,7 +24,7 @@ Question: **between the body and the doctor, where are insulin-resistant people 
 | 2. Test | Glucose is measured, insulin is not | Modules 1 and 4 (Hall, small, exploratory) | Confirmation (plan to be public first), then Kobe | Insulin finds no more people than the sensor |
 | 3. Laboratory | Insulin assays disagree | Module 7 (calculation), module 8 (NHANES): 6% change side | Disagreement person by person | The change of assay hardly moves the number of people above a cutoff |
 | 4. Cutoff | Limits were set on eye damage | History note, module 8 (NHANES): 27% | The same with a reference measure of resistance | Few people have normal tests and high insulin |
-| 5. Consequence | Are missed people really at risk? | Module 8 (deaths): undetermined. Module 10 (sugar drink): twice as many hidden cases, but insulin no better than body mass index | Follow-up: AEGIS (diabetes) | Missed people have no more diabetes later than others |
+| 5. Consequence | Are missed people really at risk? | Module 8 (deaths): undetermined. Module 10 (sugar drink): twice as many hidden cases, but insulin no better than body mass index. Module 13: insulin adds almost nothing to known facts. Module 12 (30 years): undetermined | Follow-up: AEGIS (diabetes) | Missed people have no more diabetes later than others |
 | 6. Recovery | Would finding them earlier help? | State of the art | DiRECT | Out of reach for now, kept as a perspective |
 
 Step 5 decides whether the rest matters. If missed people do not become ill more often, the blind spot is real but harmless, and we say so.

@@ -39,3 +39,18 @@ Its age is what makes it useful: 25 to 31 years of follow-up exist only for peop
 - Fasting insulin and mortality in NHANES III, 25 years: https://www.sciencedirect.com/science/article/abs/pii/S1262363624000582
 - Preprint of July 2026 on fasting insulin in NHANES 2007 to 2018, with a group with normal tests: https://www.medrxiv.org/content/10.64898/2026.07.27.26358997v1.full. Its group with normal tests has 2,913 people and is used only as a reference for insulin levels: no share with high insulin and no death result is reported for it. It also converts the insulin assays. Read through an automatic summary.
 - Not found so far: later death with diabetes among people whose HbA1c and fasting glucose were normal.
+
+# Results, phase 1 (23 December 2026, plan above committed before the analysis)
+1,642 people with normal blood tests, 464 deaths, 17 with diabetes on the certificate, up to 31 years of follow-up.
+
+| Analysis | Events | Hazard ratio per doubling of insulin |
+|---|---|---|
+| Main, adjusted including body mass index | 17 | 1.44 (0.70 to 2.94) |
+| Same, without body mass index | 17 | 3.27 (1.74 to 6.17) |
+| Death from any cause, adjusted | 464 | 0.96 (0.77 to 1.20) |
+
+**Decision by the rule.** The interval of the main analysis includes 1. The hypothesis is not registered and phase 2 stays sealed.
+
+**Reading.** Without body mass index, high insulin goes with more later deaths with diabetes. Once body mass index is in the model (hazard ratio 1.19 per unit, 1.13 to 1.26), nothing clear is left for insulin. With 17 events and 8 variables the model is overloaded and its numbers are unstable: this shows neither a link nor its absence.
+
+**The reserve of the pancreas** cannot be answered this way either: phase 2 would give about as few events, in a smaller age group. It should not be spent on this question.

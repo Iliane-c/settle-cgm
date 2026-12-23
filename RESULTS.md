@@ -63,3 +63,13 @@ Among people with normal blood tests, a high glucose 2 hours after a sugar drink
 ![Module 11](results/module11_robustness.png)
 
 The share of adults with normal tests and high insulin goes from 9% to 27% depending on the definition. Day-to-day variation of insulin changes it little (27% to 25%). A hypothesis built on one cutoff is too fragile, so the confirmation plan is being revised. Details: [docs/en/module11-robustness.md](docs/en/module11-robustness.md).
+
+## Module 12: thirty years later (NHANES III, phase 1)
+![Module 12](results/module12_thirty_years.png)
+
+1,642 people with normal tests, 17 later deaths with diabetes on the certificate. Per doubling of insulin, hazard ratio 1.44 (0.70 to 2.94) once body mass index is known: undetermined. By the rule written before, phase 2 stays sealed. Details: [docs/en/module12-thirty-years.md](docs/en/module12-thirty-years.md).
+
+## Module 13: what does insulin add to what a doctor already knows? (exploratory)
+![Module 13](results/module13_added_value.png)
+
+For finding people whose glucose stays high after sugar although both blood tests are normal, fasting insulin adds 0.001 (-0.009 to 0.011) to an AUROC of 0.67 reached with age, sex, body mass index and the two test values. Details: [docs/en/module13-added-value.md](docs/en/module13-added-value.md).
