@@ -1,0 +1,6 @@
+measure,"CGMacros, Dexcom","CGMacros, Libre",Hall,average,days for 0.8
+Mean,0.734,0.775,0.706,0.739,2.0
+95th percentile,0.492,0.651,0.578,0.574,3.0
+Time above 140,0.809,0.312,0.346,0.489,5.0
+Standard deviation,0.305,0.383,0.346,0.345,8.0
+Night mean,0.671,0.529,0.566,0.589,3.0

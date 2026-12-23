@@ -1,6 +1,6 @@
 # Text for the OSF registration
 
-**Draft, not to be used yet:** the plan is under revision.
+**Draft, not to be used yet:** this text follows plan version 1. It will be rewritten from [version 2](plan-v2-sensor.md) once the cohort is known.
 
 Template: Secondary Data Preregistration. One block per field. The wording of a field on the site may differ slightly.
 

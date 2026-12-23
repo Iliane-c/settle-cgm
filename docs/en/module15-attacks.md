@@ -55,6 +55,8 @@ So: "fasting insulin adds little", not "nothing".
 Observed hidden cases divided by those expected from the known facts, by fifth of insulin: 1.11 (0.90 to 1.31), 0.85, 0.73 (0.51 to 0.95), 0.85, 1.42 (1.25 to 1.59). The risk is lowest in the middle and highest in the top fifth. People in the top fifth have 42% more hidden cases than their age, weight and tests suggest. Tested in module 16.
 
 ## Result 2: holds
+**Softened by [module 18](module18-measure-and-days.md):** with the sensor mean and the interval of the plan, the adjusted link is 0.34 (-0.01 to 0.62), undetermined.
+
 | Attack | People | Correlation |
 |---|---|---|
 | Main (module 14) | 38 | 0.53 (0.24 to 0.76) |

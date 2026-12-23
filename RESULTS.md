@@ -93,3 +93,8 @@ A U shape seen in NHANES 2005 to 2016 is not seen again in NHANES III phase 1 (0
 ![Module 17](results/module17_what_we_need.png)
 
 About 240 people with normal blood tests, a sensor and a sugar test are needed if the true effect is half the one seen in 38 people. The Maastricht Study could answer. Kobe only if the effect is as large as in Hall. Details: [docs/en/module17-what-we-need.md](docs/en/module17-what-we-need.md).
+
+## Module 18: which sensor measure, and is the planned test honest?
+![Module 18](results/module18_measure_and_days.png)
+
+The mean is the most stable sensor measure from day to day (0.74). False alarms of the planned test stay near 2%. On the same yardstick, insulin has a small link with the 2-hour glucose (0.12, 0.09 to 0.15, 4,519 people). The sensor looks better (0.34) but its interval includes 0 (-0.01 to 0.62, 38 people): undetermined. Details: [docs/en/module18-measure-and-days.md](docs/en/module18-measure-and-days.md).
