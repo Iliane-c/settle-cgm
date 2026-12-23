@@ -1,5 +1,5 @@
 #!/bin/bash
-# Download the NHANES files needed by module 8 into data/nhanes/.
+# Download the NHANES files needed by modules 8 to 22 into data/nhanes/.
 # Usage, from the settle-cgm folder:  bash scripts/download_nhanes.sh
 # Safe to run again: files already there are skipped.
 
@@ -32,8 +32,8 @@ while read -r year letter files; do
   [ "$letter" = L ] || get "$DEATHS/NHANES_${year}_$((year + 1))_MORT_2019_PUBLIC.dat" "deaths_$year.dat" "^ *[0-9]+"
 done <<LIST
 $CONFIRM
-2005 D DEMO_D GHB_D GLU_D OGTT_D BMX_D DIQ_D SMQ_D
-2007 E DEMO_E GHB_E GLU_E OGTT_E BMX_E DIQ_E SMQ_E
+2005 D DEMO_D GHB_D GLU_D OGTT_D BMX_D DIQ_D SMQ_D BPX_D OPXRET_D
+2007 E DEMO_E GHB_E GLU_E OGTT_E BMX_E DIQ_E SMQ_E BPX_E OPXRET_E
 2009 F DEMO_F GHB_F GLU_F OGTT_F BMX_F DIQ_F SMQ_F
 2011 G DEMO_G GHB_G GLU_G OGTT_G BMX_G DIQ_G SMQ_G
 2013 H DEMO_H GHB_H GLU_H INS_H OGTT_H BMX_H DIQ_H SMQ_H
