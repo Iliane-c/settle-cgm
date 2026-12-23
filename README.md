@@ -18,7 +18,7 @@ source .venv/bin/activate
 python scripts/run_all.py
 python -m pytest
 ```
-`run_all.py` writes `results/`. `download_data.py` fetches Hall et al. 2018. `bash scripts/download_nhanes.sh` fetches NHANES (module 8). CGMacros (module 5) must be placed in `data/CGMacros/`, and `annotated_meta.txt` (module 9) in `data/islets/`. The `data/` folder is never committed.
+`run_all.py` writes `results/`. `download_data.py` fetches Hall et al. 2018. `bash scripts/download_nhanes.sh` fetches NHANES (module 8) and `bash scripts/download_nhanes3.sh` NHANES III (module 12). CGMacros (module 5) must be placed in `data/CGMacros/`, and `annotated_meta.txt` (module 9) in `data/islets/`. The `data/` folder is never committed.
 
 ## Layout
 ```
@@ -45,5 +45,6 @@ results/                 one table and one figure per module
 | 9. Islets | Do beta cells fall before or after diagnosis? | Run on organ donors, exploratory, [module 9](docs/en/module9-islets.md) |
 | 10. Warning sign | Behind normal tests, does high insulin go with a failing response to sugar? | Run on NHANES, [plan and results](docs/en/module10-sugar-drink.md) |
 | 11. Robustness | Does the result of module 8 hold under other definitions? | Exploratory, [module 11](docs/en/module11-robustness.md) |
+| 12. Thirty years later | Does high insulin behind normal tests go with later diabetes? | [Plan](docs/en/module12-thirty-years.md) written, data not opened |
 
 All modules are exploratory. The confirmation plan is a [draft under revision](docs/en/frozen-plan.md): NHANES 2021 to 2023 (`scripts/confirm_nhanes.py`) and the Metwally et al. 2025 cohort. `scripts/confirm_metwally.py` runs only after the plan is public.
