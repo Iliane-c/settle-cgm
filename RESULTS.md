@@ -103,3 +103,8 @@ The mean is the most stable sensor measure from day to day (0.74). False alarms 
 ![Module 19](results/module19_hba1c.png)
 
 HbA1c of 6.5 or more finds 29% (25 to 34) of people with a 2-hour glucose of 200 or more, fasting glucose of 126 or more finds 43%. At equal alerts, fasting glucose finds 6 points more (1 to 11). For later deaths, HbA1c is undetermined (1.26, 0.91 to 1.73, alone). Details: [docs/en/module19-hba1c.md](docs/en/module19-hba1c.md).
+
+## Module 20: does the hidden problem matter? (exploratory)
+![Module 20](results/module20_does_it_matter.png)
+
+Among people with normal tests, those with 140 mg/dL or more after sugar have a risk of death of 1.42 (0.96 to 2.11), 247 deaths: undetermined by the rule. Every variant points the same way, and two independent studies agree. Details: [docs/en/module20-does-it-matter.md](docs/en/module20-does-it-matter.md).

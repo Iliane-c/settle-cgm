@@ -4,7 +4,7 @@
 Iliane Chikhaoui, independent researcher, France. Summary of 23 December 2026. All results are exploratory.
 
 ## The problem
-Diabetes is usually looked for with HbA1c and fasting glucose. Some people pass both tests and still have a high glucose 2 hours after a sugar drink. In our US survey data, about 1 in 11 adults with normal tests is in this case (397 of 4,517, unweighted). The sugar test that finds them takes over 2 hours and is rarely done. We ask whether something simpler could reveal them.
+Diabetes is usually looked for with HbA1c and fasting glucose. Some people pass both tests and still have a high glucose 2 hours after a sugar drink. In a US national survey, about 1 in 14 adults with normal tests is in this case (7.3%, 6.4 to 8.2%). The sugar test that finds them takes over 2 hours and is rarely done. We ask whether something simpler could reveal them.
 
 ## Two candidates
 **1. Fasting insulin.** Often proposed as an early warning sign.
