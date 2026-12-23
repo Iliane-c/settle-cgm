@@ -1,0 +1,60 @@
+# Results so far
+
+Exploratory, small samples. Nothing here is confirmed on a second cohort yet.
+
+## Module 1: the blind spot
+29 people had normal HbA1c and fasting glucose; 11 of them were insulin resistant (SSPG 120 mg/dL or more).
+
+| Measure | AUROC (95% interval) | Resistant detected |
+|---|---|---|
+| Sensor mean glucose | 0.75 (0.55 to 0.91) | 3 of 11 |
+| Body mass index | 0.72 (0.49 to 0.91) | 2 of 11 |
+
+"Detected" means above a threshold that leaves 90% of insulin-sensitive people alone.
+
+![Module 1](results/module1_blind_spot.png)
+
+## Module 4: other measures
+Each measure is compared with the sensor on the same people.
+
+| Measure | People | Detected | Sensor, same people | AUROC (95% interval) |
+|---|---|---|---|---|
+| Fasting insulin | 26 | 5 of 9 | 1 of 9 | 0.78 (0.57 to 0.95) |
+| Triglycerides / HDL | 29 | 3 of 11 | 3 of 11 | 0.81 (0.64 to 0.96) |
+| Triglycerides | 29 | 1 of 11 | 3 of 11 | 0.77 (0.58 to 0.92) |
+| Body mass index | 29 | 2 of 11 | 3 of 11 | 0.72 (0.49 to 0.91) |
+| Glucose 2 h after sugar drink | 29 | 0 of 11 | 3 of 11 | 0.61 (0.39 to 0.80) |
+
+No measure is shown to be better than the sensor: every interval of the AUROC difference includes zero.
+
+![Module 4](results/module4_other_measures.png)
+
+## Module 5: two sensors on the same person
+10 people with normal blood tests (CGMacros, HOMA-IR instead of SSPG). Rank correlation with HOMA-IR: Dexcom 0.83, Libre 0.31. Dexcom reads a median 33 mg/dL above Libre.
+
+![Module 5](results/module5_two_sensors.png)
+
+## Module 6: what a compensation model predicts (simulation, no patient data)
+If the pancreas compensates resistance well, a sensor should find few resistant people with normal blood tests, while fasting insulin should find more. In a model with assumed scatter, sensor AUROC falls from 0.87 (no compensation) to 0.51 (exact compensation); fasting insulin rises from 0.85 to 0.94. The Hall result (3 of 11 found) fits any degree of compensation, so it cannot tell which is true. Details, assumptions and limits: [docs/en/model-prediction.md](docs/en/model-prediction.md).
+
+![Module 6](results/module6_model.png)
+
+## Module 7: one insulin cutoff, many laboratories (what-if calculation)
+![Module 7](results/module7_laboratories.png)
+
+With the median disagreement between insulin assays (CV 24%), one shared cutoff finds 3 of 9 resistant people in a laboratory that reads low and 7 of 9 in one that reads high (Hall data), with 1 and 8 false alarms among 17 sensitive people. Details and limits: [docs/en/module7-one-cutoff-many-labs.md](docs/en/module7-one-cutoff-many-labs.md).
+
+## Module 8: normal blood tests and high insulin in US adults (NHANES)
+![Module 8](results/module8_population.png)
+
+27% (24 to 30%) of adults with normal HbA1c and fasting glucose have insulin of 10 uU/mL or more. Changing only the assay moves 6% of them across the cutoff. Whether they die earlier is undetermined: hazard ratio 1.11 (0.95 to 1.30) per doubling of insulin. Plan written before opening the data: [docs/en/module8-nhanes-plan.md](docs/en/module8-nhanes-plan.md).
+
+## Module 9: beta cells before and after diabetes (organ donors, exploratory)
+![Module 9](results/module9_islets.png)
+
+Beta cells make up 55% of endocrine cells without diabetes, 57% in prediabetes and 42% in type 2 diabetes. Details: [docs/en/module9-islets.md](docs/en/module9-islets.md).
+
+## Module 10: is high insulin behind normal tests a warning? (NHANES)
+![Module 10](results/module10_sugar_drink.png)
+
+Among people with normal blood tests, a high glucose 2 hours after a sugar drink is twice as common with high insulin (12% against 6%). But insulin ranks these people no better than body mass index, and worse than age. This does not support adding fasting insulin to blood tests for this purpose. Plan written first: [docs/en/module10-sugar-drink.md](docs/en/module10-sugar-drink.md).

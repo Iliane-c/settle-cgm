@@ -1,0 +1,16 @@
+# SETTLE documentation
+
+Status on 23 December 2026. Start with the architecture.
+
+| File | Content |
+|---|---|
+| [architecture.md](architecture.md) | The question and the six steps where people are lost |
+| [datasets.md](datasets.md) | Datasets, links, access conditions |
+| [frozen-plan.md](frozen-plan.md) | Hypotheses frozen for the confirmation |
+| [preregistration.md](preregistration.md), [analysis-plan-blind-spot.md](analysis-plan-blind-spot.md) | Plans written before the analyses |
+| [results-blind-spot.md](results-blind-spot.md), [module4-other-measures.md](module4-other-measures.md), [exploratory-cgmacros.md](exploratory-cgmacros.md) | Modules 1, 4 and 5: glucose sensors |
+| [model-prediction.md](model-prediction.md), [module7-one-cutoff-many-labs.md](module7-one-cutoff-many-labs.md) | Modules 6 and 7: model and laboratories |
+| [module8-nhanes-plan.md](module8-nhanes-plan.md), [module9-islets.md](module9-islets.md), [module10-sugar-drink.md](module10-sugar-drink.md) | Modules 8 to 10: population, pancreas, warning sign |
+| [state-of-the-art.md](state-of-the-art.md), [remission-state-of-the-art.md](remission-state-of-the-art.md), [thresholds-history-and-architecture.md](thresholds-history-and-architecture.md) | Reviews |
+| [RESEARCH_PROPOSAL.md](RESEARCH_PROPOSAL.md), [research-questions.md](research-questions.md) | Earlier proposal and questions, kept as a record |
+| [results.md](results.md), [analysis-plan-insulin-resistance.md](analysis-plan-insulin-resistance.md) | First pilot |
