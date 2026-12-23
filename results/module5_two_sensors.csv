@@ -1,0 +1,5 @@
+sensor,group,people,spearman_with_homa_ir,median_dexcom_minus_libre
+Dexcom,normal blood tests,10,0.8303030303030302,32.78301342150969
+Dexcom,everyone,44,0.5250176180408738,32.78301342150969
+Libre,normal blood tests,10,0.309090909090909,32.78301342150969
+Libre,everyone,44,0.5278365045806905,32.78301342150969
