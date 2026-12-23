@@ -88,3 +88,8 @@ Fasting insulin adds little in every variant (point estimates below 0.02), while
 ![Module 16](results/module16_u_shape.png)
 
 A U shape seen in NHANES 2005 to 2016 is not seen again in NHANES III phase 1 (0.06, -0.11 to 0.24), which is too small to exclude it. Details: [docs/en/module16-u-shape.md](docs/en/module16-u-shape.md).
+
+## Module 17: what do we need to settle the sensor result? (study size)
+![Module 17](results/module17_what_we_need.png)
+
+About 240 people with normal blood tests, a sensor and a sugar test are needed if the true effect is half the one seen in 38 people. The Maastricht Study could answer. Kobe only if the effect is as large as in Hall. Details: [docs/en/module17-what-we-need.md](docs/en/module17-what-we-need.md).

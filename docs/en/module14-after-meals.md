@@ -50,5 +50,6 @@ Main sensor measure minus fasting glucose: 0.25 (-0.18 to 0.67).
 - Singh et al., preprint, December 2025 (Duke): sugar drink taken at home with a sensor. 3 of 35 people with normal HbA1c had a 2-hour value of 140 to 199. https://www.medrxiv.org/content/10.64898/2025.12.14.25341915v1.full
 
 ## Where this could be confirmed
+Updated in [module 17](module17-what-we-need.md): the Maastricht Study is the best fit.
 - Kobe: 64 people without known diabetes, sensor data public, 2-hour glucose measured. The value has to be requested.
 - Metwally et al.: 14 eligible people, sealed until registration. Too few alone.
