@@ -108,3 +108,8 @@ HbA1c of 6.5 or more finds 29% (25 to 34) of people with a 2-hour glucose of 200
 ![Module 20](results/module20_does_it_matter.png)
 
 Among people with normal tests, those with 140 mg/dL or more after sugar have a risk of death of 1.42 (0.96 to 2.11), 247 deaths: undetermined by the rule. Every variant points the same way, and two independent studies agree. Details: [docs/en/module20-does-it-matter.md](docs/en/module20-does-it-matter.md).
+
+## Module 21: who should take the sugar test? (exploratory)
+![Module 21](results/module21_who_to_test.png)
+
+Testing the 30% of people with the highest score (age, sex, body mass index, both tests) finds 54% (47 to 62) of hidden cases, with 7.5 tests for one case in place of 13.6. Insulin is not shown to help. A simple points rule did not travel to NHANES III. Details: [docs/en/module21-who-to-test.md](docs/en/module21-who-to-test.md).
