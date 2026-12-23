@@ -44,5 +44,6 @@ results/                 one table and one figure per module
 | 8. Population | How many people have normal blood tests and high insulin, and do they die earlier? | Run on NHANES, [plan and results](docs/en/module8-nhanes-plan.md) |
 | 9. Islets | Do beta cells fall before or after diagnosis? | Run on organ donors, exploratory, [module 9](docs/en/module9-islets.md) |
 | 10. Warning sign | Behind normal tests, does high insulin go with a failing response to sugar? | Run on NHANES, [plan and results](docs/en/module10-sugar-drink.md) |
+| 11. Robustness | Does the result of module 8 hold under other definitions? | Exploratory, [module 11](docs/en/module11-robustness.md) |
 
-Modules 1 to 10 are exploratory. The confirmation is described in the [frozen plan](docs/en/frozen-plan.md): NHANES 2021 to 2023 (`scripts/confirm_nhanes.py`) and the Metwally et al. 2025 cohort. `scripts/confirm_metwally.py` runs only after the plan is public.
+All modules are exploratory. The confirmation plan is a [draft under revision](docs/en/frozen-plan.md): NHANES 2021 to 2023 (`scripts/confirm_nhanes.py`) and the Metwally et al. 2025 cohort. `scripts/confirm_metwally.py` runs only after the plan is public.

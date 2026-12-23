@@ -58,3 +58,8 @@ Beta cells make up 55% of endocrine cells without diabetes, 57% in prediabetes a
 ![Module 10](results/module10_sugar_drink.png)
 
 Among people with normal blood tests, a high glucose 2 hours after a sugar drink is twice as common with high insulin (12% against 6%). But insulin ranks these people no better than body mass index, and worse than age. This does not support adding fasting insulin to blood tests for this purpose. Plan written first: [docs/en/module10-sugar-drink.md](docs/en/module10-sugar-drink.md).
+
+## Module 11: can we break the 27%? (exploratory)
+![Module 11](results/module11_robustness.png)
+
+The share of adults with normal tests and high insulin goes from 9% to 27% depending on the definition. Day-to-day variation of insulin changes it little (27% to 25%). A hypothesis built on one cutoff is too fragile, so the confirmation plan is being revised. Details: [docs/en/module11-robustness.md](docs/en/module11-robustness.md).

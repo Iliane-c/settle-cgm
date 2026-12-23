@@ -1,4 +1,6 @@
-# Frozen plan, version 1
+# Plan for the confirmation, version 1
+
+**Status, 23 December 2026: draft, not registered, under revision.** [Module 11](module11-robustness.md) showed that A1 and A2 depend too much on the chosen cutoff. The confirmation data have not been opened.
 
 Author: Iliane Chikhaoui. Written 23 December 2026. Becomes frozen when registered on OSF. After that, any change is reported as a deviation, never made silently.
 
