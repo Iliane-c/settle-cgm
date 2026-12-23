@@ -113,3 +113,8 @@ Among people with normal tests, those with 140 mg/dL or more after sugar have a 
 ![Module 21](results/module21_who_to_test.png)
 
 Testing the 30% of people with the highest score (age, sex, body mass index, both tests) finds 54% (47 to 62) of hidden cases, with 7.5 tests for one case in place of 13.6. Insulin is not shown to help. A simple points rule did not travel to NHANES III. Details: [docs/en/module21-who-to-test.md](docs/en/module21-who-to-test.md).
+
+## Module 22: do hidden cases already have damage in the eyes? (exploratory)
+![Module 22](results/module22_eyes.png)
+
+No sign of it: 5 of 101 hidden cases have damage against 42 of 540 others, odds ratio 0.71 (0.18 to 2.86), too few people to say more. Among the three tests, HbA1c is the only one that keeps a link with eye damage when they are taken together (1.35, 1.01 to 1.81). Details: [docs/en/module22-eyes.md](docs/en/module22-eyes.md).

@@ -49,3 +49,5 @@ Cox model, age as time scale, adjusted for sex, body mass index and smoking.
 - 70 deaths only among hidden cases. One sugar test per person, whose result changes from day to day.
 - Not accounted for: physical activity, education, blood pressure, other illnesses. Low physical activity or illness can raise the 2-hour glucose and the risk of death.
 - Nothing here shows that finding or treating these people would help them.
+
+**Added after [module 22](module22-eyes.md):** the eyes of hidden cases show no sign of more damage (few people). The idea that hidden cases matter stays open.

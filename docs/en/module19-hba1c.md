@@ -67,7 +67,7 @@ Neither test shows a higher risk of death in the prediabetes range here.
 ## Limits
 - Fasting and 2-hour glucose are measured the same morning, by the same method. This favours fasting glucose.
 - The 2-hour glucose varies from one day to another and was measured once. It is not a perfect reference.
-- Deaths from any cause only. No data here on eyes, kidneys or later diabetes, for which HbA1c was chosen.
+- Deaths from any cause only. No data here on kidneys or later diabetes. For the eyes, see [module 22](module22-eyes.md): HbA1c does best there.
 
 ## Reading
 HbA1c is practical (no fasting) and rarely wrong when high. A normal value does not rule out a problem. This is why the project looks at people with normal tests.

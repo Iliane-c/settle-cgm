@@ -55,5 +55,6 @@ results/                 one table and one figure per module
 | 19. HbA1c | Is HbA1c itself a good test? | Rarely wrong when high, misses most cases, [module 19](docs/en/module19-hba1c.md) |
 | 20. Does it matter? | Do hidden cases die earlier? | Undetermined, points to yes, [module 20](docs/en/module20-does-it-matter.md) |
 | 21. Who to test | Who should take the sugar test? | 30% tested, 54% of cases found, [module 21](docs/en/module21-who-to-test.md) |
+| 22. Eyes | Do hidden cases already have eye damage? | No sign of it, few people, [module 22](docs/en/module22-eyes.md) |
 
 All modules are exploratory. The current confirmation plan is [version 2, the sensor question](docs/en/plan-v2-sensor.md) (`scripts/confirm_sensor.py`), not registered yet. A two-page [summary](docs/en/summary.md) presents the project. Older plans: [version 1](docs/en/frozen-plan.md) on NHANES 2021 to 2023 (`scripts/confirm_nhanes.py`) and the Metwally et al. 2025 cohort. `scripts/confirm_metwally.py` runs only after the plan is public.
