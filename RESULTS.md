@@ -123,3 +123,8 @@ No sign of it: 5 of 101 hidden cases have damage against 42 of 540 others, odds 
 ![Module 23](results/module23_second_test.png)
 
 With the published day-to-day variation of the sugar test (16.7%), a second test would confirm 44% (39 to 50) of hidden cases. A lasting problem concerns about 5% (3 to 8) of adults with normal tests, not 7%. The noise of the test does not explain why known facts find them badly (best possible AUROC 0.94, reached 0.67). Details: [docs/en/module23-second-test.md](docs/en/module23-second-test.md).
+
+## Module 24: what comes first in relapse, weight or metabolism? (exploratory)
+![Module 24](results/module24_relapse.png)
+
+Public data of the Newcastle part of DiRECT, 13 people who relapsed and 20 who stayed in remission. Before relapse, no measure clearly separates them. Weight regain from 5 to 12 months: 4.5 kg against 1.9 kg, AUROC 0.69 (0.44 to 0.91), undetermined. Fasting insulin at 5 months says nothing (0.52). Details: [docs/en/module24-relapse.md](docs/en/module24-relapse.md).

@@ -18,7 +18,7 @@ source .venv/bin/activate
 python scripts/run_all.py
 python -m pytest
 ```
-`run_all.py` writes `results/`. `download_data.py` fetches Hall et al. 2018. `bash scripts/download_nhanes.sh` fetches NHANES (module 8) and `bash scripts/download_nhanes3.sh` NHANES III (module 12). CGMacros (module 5) must be placed in `data/CGMacros/`, and `annotated_meta.txt` (module 9) in `data/islets/`. The `data/` folder is never committed.
+`run_all.py` writes `results/`. `download_data.py` fetches Hall et al. 2018. `bash scripts/download_nhanes.sh` fetches NHANES (module 8) and `bash scripts/download_nhanes3.sh` NHANES III (module 12). CGMacros (module 5) must be placed in `data/CGMacros/`, `annotated_meta.txt` (module 9) in `data/islets/`, and the folders of https://doi.org/10.17632/8z6jfmvdtf.1 (module 24) in `data/direct/`. The `data/` folder is never committed.
 
 ## Layout
 ```
@@ -57,5 +57,6 @@ results/                 one table and one figure per module
 | 21. Who to test | Who should take the sugar test? | 30% tested, 54% of cases found, [module 21](docs/en/module21-who-to-test.md) |
 | 22. Eyes | Do hidden cases already have eye damage? | No sign of it, few people, [module 22](docs/en/module22-eyes.md) |
 | 23. Second test | Would hidden cases still be cases on another day? | About half or a little less, [module 23](docs/en/module23-second-test.md) |
+| 24. Relapse | After remission, what moves first, weight or metabolism? | Undetermined, few people, [module 24](docs/en/module24-relapse.md) |
 
 All modules are exploratory. The current confirmation plan is [version 2, the sensor question](docs/en/plan-v2-sensor.md) (`scripts/confirm_sensor.py`), not registered yet. A two-page [summary](docs/en/summary.md) presents the project. Older plans: [version 1](docs/en/frozen-plan.md) on NHANES 2021 to 2023 (`scripts/confirm_nhanes.py`) and the Metwally et al. 2025 cohort. `scripts/confirm_metwally.py` runs only after the plan is public.
